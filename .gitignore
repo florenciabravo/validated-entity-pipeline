@@ -1,0 +1,17 @@
+# Archivos de entorno y credenciales (secreto)
+.env
+*.env
+
+# Entorno virtual de Python
+.venv/
+venv/
+ENV/
+
+# Archivos temporales y caché de Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Configuración del editor (opcional)
+.vscode/
+.DS_Store
